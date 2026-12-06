@@ -1,75 +1,17 @@
 {
   "username": "charangowdamd-cmd",
-  "fetched_at": "2026-12-05T04:58:55.905739+00:00",
-  "total_contributions": 142,
+  "fetched_at": "2026-12-06T04:39:22.717369+00:00",
+  "total_contributions": 148,
   "current_streak": 1,
   "longest_streak": 15,
-  "active_days": 66,
+  "active_days": 67,
   "peak_day": {
     "date": "2026-11-15",
     "count": 14
   },
-  "days_count": 371,
+  "days_count": 365,
   "weeks_count": 53,
   "weeks": [
-    [
-      {
-        "date": "2025-11-30",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on November 30th.",
-        "weekday": 0,
-        "month": "Nov"
-      },
-      {
-        "date": "2025-12-01",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on December 1st.",
-        "weekday": 1,
-        "month": "Dec"
-      },
-      {
-        "date": "2025-12-02",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on December 2nd.",
-        "weekday": 2,
-        "month": "Dec"
-      },
-      {
-        "date": "2025-12-03",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on December 3rd.",
-        "weekday": 3,
-        "month": "Dec"
-      },
-      {
-        "date": "2025-12-04",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on December 4th.",
-        "weekday": 4,
-        "month": "Dec"
-      },
-      {
-        "date": "2025-12-05",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on December 5th.",
-        "weekday": 5,
-        "month": "Dec"
-      },
-      {
-        "date": "2025-12-06",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on December 6th.",
-        "weekday": 6,
-        "month": "Dec"
-      }
-    ],
     [
       {
         "date": "2025-12-07",
@@ -3085,6 +3027,22 @@
         "weekday": 6,
         "month": "Dec"
       }
+    ],
+    [
+      {
+        "date": "2026-12-06",
+        "level": 2,
+        "count": 6,
+        "tooltip": "6 contributions on December 6th.",
+        "weekday": 0,
+        "month": "Dec"
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   ]
 }
