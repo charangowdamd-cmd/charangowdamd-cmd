@@ -1,75 +1,17 @@
 {
   "username": "charangowdamd-cmd",
-  "fetched_at": "2026-12-19T02:55:46.907296+00:00",
+  "fetched_at": "2026-12-20T02:40:36.045701+00:00",
   "total_contributions": 183,
   "current_streak": 0,
   "longest_streak": 15,
-  "active_days": 70,
+  "active_days": 69,
   "peak_day": {
     "date": "2026-12-08",
     "count": 15
   },
-  "days_count": 371,
+  "days_count": 365,
   "weeks_count": 53,
   "weeks": [
-    [
-      {
-        "date": "2025-12-14",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on December 14th.",
-        "weekday": 0,
-        "month": "Dec"
-      },
-      {
-        "date": "2025-12-15",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on December 15th.",
-        "weekday": 1,
-        "month": "Dec"
-      },
-      {
-        "date": "2025-12-16",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on December 16th.",
-        "weekday": 2,
-        "month": "Dec"
-      },
-      {
-        "date": "2025-12-17",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on December 17th.",
-        "weekday": 3,
-        "month": "Dec"
-      },
-      {
-        "date": "2025-12-18",
-        "level": 1,
-        "count": 3,
-        "tooltip": "3 contributions on December 18th.",
-        "weekday": 4,
-        "month": "Dec"
-      },
-      {
-        "date": "2025-12-19",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on December 19th.",
-        "weekday": 5,
-        "month": "Dec"
-      },
-      {
-        "date": "2025-12-20",
-        "level": 0,
-        "count": 0,
-        "tooltip": "No contributions on December 20th.",
-        "weekday": 6,
-        "month": "Dec"
-      }
-    ],
     [
       {
         "date": "2025-12-21",
@@ -3085,6 +3027,22 @@
         "weekday": 6,
         "month": "Dec"
       }
+    ],
+    [
+      {
+        "date": "2026-12-20",
+        "level": 0,
+        "count": 0,
+        "tooltip": "No contributions on December 20th.",
+        "weekday": 0,
+        "month": "Dec"
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   ]
 }
